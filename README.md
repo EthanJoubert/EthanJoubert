@@ -1,33 +1,67 @@
-# Ethan Joubert
+<div align="center">
 
-**Backend software developer · C# / .NET**
+<h1>Hey, I'm Ethan Joubert 👋</h1>
 
-I build APIs and the data layers behind them. I work professionally in C# and .NET, and outside of work I build full products end to end. Right now I'm going deeper on the fundamentals: runtime internals, database design and query performance, and distributed systems.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=512BD4&center=true&vCenter=true&width=520&lines=Backend+Software+Developer;C%23+%2F+.NET+Engineer;Building+Urban+Uprise;Always+Learning)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ethanjoubert-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ethanjoubert/)
+<br>
 
-## Tech I work with
+<a href="https://www.linkedin.com/in/ethanjoubert/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.urbanuprise.co.za/">
+  <img src="https://img.shields.io/badge/Urban_Uprise-512BD4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Urban Uprise" />
+</a>
 
-| Area | Tools |
-| --- | --- |
-| Languages | C#, Java, TypeScript, Python, SQL |
-| Backend | ASP.NET Core, Entity Framework Core, Spring Boot, FastAPI |
-| Data | PostgreSQL, SQL Server, MySQL |
-| Auth | JWT, ASP.NET Core Identity, Spring Security, OAuth 2.0 |
-| Frontend | React, Vite |
-| Tooling | Docker, Docker Compose, GitHub Actions, Git |
+<br><br>
 
-## What I'm building
+</div>
 
-- **FPL Recommender**: transfer, captaincy and chip recommendations for Fantasy Premier League, with head-to-head rival tracking. A .NET API on PostgreSQL, a Python FastAPI service that runs a linear-programming squad optimiser, and a React front end, all run with Docker Compose.
-- **Appointment & Queue Management API**: a multi-tenant platform where businesses manage services, staff, bookings and walk-in queues. Built with Java, Spring Boot and Spring Security.
-- **ConsultBook**: a two-sided booking platform for consulting businesses. Customers book their own appointments; staff and admins manage schedules, services and clients. ASP.NET Core, EF Core and SQL Server, with JWT authentication.
-- **StudyDeck**: an API-first study organiser for students, covering calendar sync, notes, a study timer and group assignments. C#, PostgreSQL and Blazor.
+## About Me
 
-These repositories are private while they're in development. I'm happy to walk through any of them; reach out on LinkedIn.
+I'm a **backend-focused Software Developer** working professionally with **C# and .NET**. I design and build APIs and the data layers behind them, and I care about clean architecture, solid tests and understanding how things work under the hood.
 
-## How I work
+I'm also part of the team building the **[Urban Uprise](https://www.urbanuprise.co.za/)** platform. Outside of that, I build full products end to end and keep sharpening my fundamentals in runtime internals, database design and distributed systems.
 
-- Tests first, with integration tests against real databases where it matters
-- Small pull requests, one per issue, reviewed before merging
-- Architecture decisions recorded as ADRs
+<br>
+
+## Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,java,spring,py,fastapi,ts,react,nextjs,vite,postgres,mysql,supabase,docker,githubactions,git,github,visualstudio,vscode&theme=dark&perline=10)](https://skillicons.dev)
+
+<br>
+
+## Featured Work
+
+### 🎵 [Urban Uprise](https://www.urbanuprise.co.za/)
+A global music platform built in Africa for creating, collaborating on and releasing music. Artists, producers and engineers plan projects, write together and find opportunities in one place. I work on the platform's development.
+
+### ⚽ FPL Recommender
+Transfer, captaincy and chip recommendations for Fantasy Premier League, with head-to-head rival tracking. A **.NET** API on **PostgreSQL**, a **Python FastAPI** service running a linear-programming squad optimiser, and a **React + TypeScript** front end, all running under **Docker Compose**.
+
+### 🗓️ Appointment & Queue Management API
+A multi-tenant platform where businesses manage services, staff, bookings and walk-in queues. Built with **Java**, **Spring Boot** and **Spring Security**.
+
+### 💼 ConsultBook
+A two-sided booking platform for consulting businesses. Customers book their own appointments while staff and admins manage schedules, services and clients. Built with **ASP.NET Core**, **EF Core**, **SQL Server** and **JWT** auth.
+
+### 📚 StudyDeck
+An API-first study organiser for students, covering calendar sync, notes, a study timer and group assignments. Built with **C#**, **PostgreSQL** and **Blazor**.
+
+> Most of these repositories are private while they're in active development. I'm happy to walk through any of them, so reach out on [LinkedIn](https://www.linkedin.com/in/ethanjoubert/).
+
+<br>
+
+## How I Work
+
+- **Tests first**, with integration tests against real databases where it matters
+- **Small, focused pull requests**: one issue per branch, reviewed before merging
+- **Decisions written down** as Architecture Decision Records
+
+<br>
+
+<div align="center">
+
+**Thanks for visiting!**
+
+</div>
