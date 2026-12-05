@@ -2,7 +2,7 @@
 
 <h1>Hey, I'm Ethan Joubert 👋</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=512BD4&center=true&vCenter=true&width=520&lines=Backend+Software+Developer;C%23+%2F+.NET+Engineer;Building+Urban+Uprise;Always+Learning)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=512BD4&center=true&vCenter=true&width=520&lines=Backend+Software+Developer;C%23+%2F+.NET+Engineer;AI-First+Developer;Building+Urban+Uprise;Always+Learning)](https://git.io/typing-svg)
 
 <br>
 
@@ -20,6 +20,8 @@
 ## About Me
 
 I'm a **backend-focused Software Developer** working professionally with **C# and .NET**. I design and build APIs and the data layers behind them, and I care about clean architecture, solid tests and understanding how things work under the hood.
+
+I'm an **AI-first developer**. I use AI coding agents at every stage of the work: planning and design, implementation, testing and code review. That lets me ship faster, and I still own every decision and understand every line that goes in.
 
 I'm also part of the team building the **[Urban Uprise](https://www.urbanuprise.co.za/)** platform. Outside of that, I build full products end to end and keep sharpening my fundamentals in runtime internals, database design and distributed systems.
 
@@ -49,14 +51,6 @@ A two-sided booking platform for consulting businesses. Customers book their own
 An API-first study organiser for students, covering calendar sync, notes, a study timer and group assignments. Built with **C#**, **PostgreSQL** and **Blazor**.
 
 > Most of these repositories are private while they're in active development. I'm happy to walk through any of them, so reach out on [LinkedIn](https://www.linkedin.com/in/ethanjoubert/).
-
-<br>
-
-## How I Work
-
-- **Tests first**, with integration tests against real databases where it matters
-- **Small, focused pull requests**: one issue per branch, reviewed before merging
-- **Decisions written down** as Architecture Decision Records
 
 <br>
 
