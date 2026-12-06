@@ -41,16 +41,7 @@ A global music platform built in Africa for creating, collaborating on and relea
 ### ⚽ FPL Recommender
 Transfer, captaincy and chip recommendations for Fantasy Premier League, with head-to-head rival tracking. A **.NET** API on **PostgreSQL**, a **Python FastAPI** service running a linear-programming squad optimiser, and a **React + TypeScript** front end, all running under **Docker Compose**.
 
-### 🗓️ Appointment & Queue Management API
-A multi-tenant platform where businesses manage services, staff, bookings and walk-in queues. Built with **Java**, **Spring Boot** and **Spring Security**.
-
-### 💼 ConsultBook
-A two-sided booking platform for consulting businesses. Customers book their own appointments while staff and admins manage schedules, services and clients. Built with **ASP.NET Core**, **EF Core**, **SQL Server** and **JWT** auth.
-
-### 📚 StudyDeck
-An API-first study organiser for students, covering calendar sync, notes, a study timer and group assignments. Built with **C#**, **PostgreSQL** and **Blazor**.
-
-> Most of these repositories are private while they're in active development. I'm happy to walk through any of them, so reach out on [LinkedIn](https://www.linkedin.com/in/ethanjoubert/).
+> These projects are private while they're in active development. I'm happy to walk through them, so reach out on [LinkedIn](https://www.linkedin.com/in/ethanjoubert/).
 
 <br>
 
